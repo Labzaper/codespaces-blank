@@ -1,0 +1,46 @@
+# Bitácora de Tareas - Dashboard Prospectos O-2026
+
+Este archivo contiene el registro de los prompts enviados por el usuario y las acciones realizadas por el agente.
+
+---
+
+## Tarea 1: Ejecución del Dashboard
+**Prompt del Usuario:**
+`streamlit run dashboard.py`
+
+**Acción del Agente:**
+- Activó el skill `developing-with-streamlit`.
+- Ejecutó el script de descubrimiento de Streamlit para cargar documentación de referencia.
+- Inició el servidor de Streamlit en segundo plano (PID 59644).
+- Proporcionó las URLs de acceso (Local, Network, External).
+
+---
+
+## Tarea 2: Documentación y Requerimientos
+**Prompt del Usuario:**
+`Documenta el tablero creando el archivo readme.md y crea además un archivo de requerimientos requirements.txt`
+
+**Acción del Agente:**
+- Analizó el código fuente de `dashboard.py` para identificar dependencias y funcionalidades.
+- Creó el archivo `requirements.txt` con las librerías: `streamlit`, `pandas`, `plotly`, `openpyxl`.
+- Creó el archivo `readme.md` con una descripción completa del proyecto, características, estructura y guía de uso.
+
+---
+
+## Tarea 3: Consulta de Acceso
+**Prompt del Usuario:**
+`Cómo puedo abrir el dashboard?`
+
+**Acción del Agente:**
+- Verificó que el proceso seguía activo.
+- Proporcionó instrucciones detalladas y enlaces para acceder al dashboard en ejecución.
+
+---
+
+## Tarea 4: Creación de Bitácora
+**Prompt del Usuario:**
+`Crea una bitacora de las tareas efectuadas agregando el prompt utilizado y la acción realizada por el agente, almacena todo en un archivo de texto con el nombre bitacora-prompts.txt`
+
+**Acción del Agente:**
+- Recopiló la historia de la sesión.
+- Generó y guardó el archivo `bitacora-prompts.txt` con el resumen estructurado de la interacción.
