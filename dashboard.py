@@ -223,6 +223,17 @@ if df is not None:
                 </div>
             """, unsafe_allow_html=True)
 
+        st.markdown("---")
+        st.markdown("##### 📊 Correlación Estratégica: Canal vs Etapa del Funnel")
+        df_corr = df_filtered.groupby(['Canal', 'Etapa del funnel']).size().reset_index(name='Cantidad')
+        fig_corr = px.bar(
+            df_corr, x='Canal', y='Cantidad', color='Etapa del funnel',
+            template="plotly_white",
+            barmode='stack',
+            color_discrete_sequence=px.colors.qualitative.Pastel
+        )
+        st.plotly_chart(fig_corr, use_container_width=True)
+
     elif st.session_state.active_tab == "Análisis Detallado":
         st.html('<div style="background-color: #E4002B; color: white; padding: 15px; border-radius: 10px; margin-bottom: 20px; font-size: 1.5rem; font-weight: bold; text-align: center;">🔍 Análisis Detallado</div>')
         col_left, col_right = st.columns(2)
